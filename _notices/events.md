@@ -2,7 +2,7 @@
 title: Events
 author: Questionable Research Labs
 layout: default
-date: "2026-07-18 10:22:00"
+date: "2026-12-12 10:22:00"
 ---
 
 ## Events on the Horizon
