@@ -17,7 +17,6 @@ This a very social day of playing Minecraft with friends is **completely unneces
 
 
 <br>
-
 ## COME AND GONE
 - **KiwiHack** - Friday 9th to Saturday 10th Oct<br>
 This is a 24hr hackathon at Manukau Institute of Technology. We will have two teams going down to make something random and interesting<br>
@@ -25,7 +24,7 @@ It's a chance to make a prototype of some crazy idea at speed. It's teamwork in 
 24 hours will go by Very Very fast. <br>
 - **Brew a Beer, Distill a Gin, and make a Cheese Day** - Sunday 20th Sept<br>
 Being an Adult is tricky - but this day is not. Join us in the lab to taste and learn and chat!! <br>
-<br><br>
+<br><br> 
 
 - **MINECRAFT GAME DAY** - Sunday 16th Aug<br>
 Join us for a day of Minecraft mayhem in the Labs!!<br>
