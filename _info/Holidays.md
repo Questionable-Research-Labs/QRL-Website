@@ -2,7 +2,7 @@
 title: Holidays
 author: Questionable Research Labs
 layout: default
-date: "2025-09-18 08:22:00"
+date: "2026-12-12 08:22:00"
 ---
 
 ## Dec Holiday's 2026 ##
