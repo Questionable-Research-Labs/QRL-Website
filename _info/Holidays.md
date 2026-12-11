@@ -5,22 +5,17 @@ layout: default
 date: "2025-09-18 08:22:00"
 ---
 
-## Oct Holiday's 2026##
+## Dec Holiday's 2026##
 <br>
-Here is the Oct Holidays [I AM COMING](https://forms.gle/rXsUJNyQQJMytyww6) Form.<br>
-The full days are $55 and lunch is included. If you can't afford it, grab a sponsored slot (just ask).
+At this stage we have only one event on Friday Dec 18th [A Minecraft Gameday](https://forms.gle/BBnviV9o4bZvyDk9A).<br>
+We will be moving buildings after this and will be in hibernation mode until the new space is secured. Hopefully in Jan/Feb.
 <br><br>
 
-<p align="left"><b>NOT SERIOUS Day</b></p>
-Tuesday 6th - 8:30am to 5pm <br>
-This is a social day. Hang out and play games with friends. The lab is a our creative playground. Serious things might happen but that will be accidental. Lunch provided and plenty of fruit and water will be available. 
+<p align="left"><b>MINECRAFT Game Day</b></p>
+Friday 18th - 8:30am to 5pm <br>
+Join us for a day of Minecraft mayhem in the Labs!!<br>
+This a wildly social day of playing Minecraft with friends is **completely unnecessary fun!** <br>
 <br><br>
-
-<p align="left"><b>SERIOUS Day</b></p>
-Wednesday 7th - 8:30am to 5pm <br>
-his is much like the Projects Group - it is a day for independently working on projects - whatever that is for you. A Social, create, make and break day. People will be coding, playing games, working on robotics and electronics, and generally reinventing the world. Do your thing. <br><br>  
-
-
-**Here is the Holidays [I AM COMING](https://forms.gle/rXsUJNyQQJMytyww6) form.**<br> 
+**Here is the Minecraft Gameday [I AM COMING](https://forms.gle/BBnviV9o4bZvyDk9A) form.**<br> 
 
 
